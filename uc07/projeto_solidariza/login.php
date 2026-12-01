@@ -8,6 +8,24 @@ include_once 'includes/header.php';
             <h2>Login</h2>
             <p>Entre com suas credenciais para acessar sua conta.</p>
         </div>
+
+    <?php
+
+        if (isset($_GET['sucesso'])){
+            $mensagensSucesso = [
+                'cadastro' => 'Cadastro realizado com sucesso! Faça login para continuar.',
+            ];
+
+            $texto = $mensagensSucesso[$_GET['sucesso']] ?? '';
+            
+            if ($texto){
+                echo "<div class= 'alerta alerta-sucesso'>".htmlspecialchars($texto)."</div>";
+                    
+            }
+        }
+
+    ?>
+
         <form id="form-login" class="formulario" method="post" action="actions/auth_login.php">
             <div class="grupo-input">
                 <label for="email">Email:</label>
