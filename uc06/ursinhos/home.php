@@ -171,9 +171,9 @@ footer {
 
     <div class="nav-links">
         <a href="home.php">Home</a>
-        <a href="abrir_chamado.php">Chamados</a>
+        <a href="chamados.php">Chamados</a>
         <a href="meus_chamados.php">Meus Chamados</a>
-        <a href="sair.php">Sair</a>
+        <a href="index 1.php">Sair</a>
     </div>
 
 </nav>
