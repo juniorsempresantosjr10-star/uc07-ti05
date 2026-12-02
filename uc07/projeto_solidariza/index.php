@@ -4,7 +4,7 @@ include_once 'includes/header.php';
 
 <main class="conteudo-principal">
     <section class="hero-section">
-      <div class="hero-textos"
+      <div class="hero-textos">
            <h2>A Solidaridade move o mundo, faça parte ciclo</h2>
            <p>conectando quem deseja com as campamhas de arrecadação que mais precisam. doe roupas, móveis, alimentos e tempo</p>
 
