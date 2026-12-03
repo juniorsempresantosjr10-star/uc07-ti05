@@ -1,7 +1,5 @@
 <?php
  
- 
- 
 if ($_SERVER ['REQUEST_METHOD'] !== 'POST') {
     header('Location: ../cadastro.php');
     exit;
@@ -9,15 +7,15 @@ if ($_SERVER ['REQUEST_METHOD'] !== 'POST') {
  
 require_once '../config/conexao.php';
  
-$nome = trim($_POST['nome'] ?? '');
-$email = filter_var(trim($_POST['email'] ?? ''), FILTER_VALIDATE_EMAIL);
-$senha = trim($_POST['senha'] ?? '');
-$confirmar_senha = trim($_POST['confirmar_senha'] ?? '');
-$cep = trim($_POST['cep'] ?? '');
-$logradouro = trim($_POST['logradouro'] ?? '');
-$bairro = trim($_POST['bairro'] ?? '');
-$cidade = trim($_POST['cidade'] ?? '');
-$uf = strtoupper(trim($_POST['uf'] ?? ''));
+ $nome = trim($_POST['nome'] ?? '');
+ $email = filter_var(trim($_POST['email'] ?? ''), FILTER_VALIDATE_EMAIL);
+ $senha = trim($_POST['senha'] ?? '');
+ $confirmar_senha = trim($_POST['confirmar_senha'] ?? '');
+ $cep = trim($_POST['cep'] ?? '');
+ $logradouro = trim($_POST['logradouro'] ?? '');
+ $bairro = trim($_POST['bairro'] ?? '');
+ $cidade = trim($_POST['cidade'] ?? '');
+ $uf = strtoupper(trim($_POST['uf'] ?? ''));
  
 if (empty($nome) || empty($email) || empty($senha) || empty($confirmar_senha) || empty($cep) || empty($logradouro) || empty($bairro) || empty($cidade) || empty($uf)) {
     header('Location: ../cadastro.php?erro=campos_obrigatorios');
