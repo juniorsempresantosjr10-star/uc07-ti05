@@ -26,7 +26,7 @@ include_once 'includes/header.php';
                 <p>Crie uma conta informando seu cep, nós organizamos a logistica para voce</p>
             </div>
             <div class="card">
-                <h4>2. faça sua doação</h4>
+                <h4>2. Faça sua doação</h4>
                 <p>doe roupas, móveis, alimentos e tempo para contribuir com as causas que você acredita.</p>
             </div>
             <div class="card">
