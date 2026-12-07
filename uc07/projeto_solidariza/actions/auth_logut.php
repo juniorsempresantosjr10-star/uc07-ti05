@@ -1,4 +1,5 @@
 <?php
+
 sessin_start();
 
 $_SESSION = [];
