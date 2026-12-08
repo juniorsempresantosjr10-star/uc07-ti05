@@ -1,3 +1,19 @@
+<?php
+
+if(session_status() === PHP_SESSION_NONE){
+    session_start();
+}
+
+$estalogado = isset($_SESSION['usuario_id']);
+
+$primeiroNome = '';
+if ($estalogado) {
+    $nomeCompleto = $_SESSION['usuario_nome'];
+    $primeiroNome = explode(' ', $nomeCompleto)[0];
+}
+
+?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
