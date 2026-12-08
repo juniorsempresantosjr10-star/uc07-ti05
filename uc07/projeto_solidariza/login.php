@@ -24,6 +24,19 @@ include_once 'includes/header.php';
             }
         }
 
+            if (isset($_GET['erro'])){
+                $mensagensErro = [
+                    'campos_vazios' => 'informe e-mail e senha.',
+                    'credenciais' => 'E-mail ou senha incorretos.',
+                    'acesso_negado' => 'Acesso negado. Faça login para continuar.',
+                    'sistema' => 'Erro no sistema. Tente novamente mais tarde.',
+                ];
+
+                $texto = $mensagensErro[$_GET['erro']] ?? 'não foi possível realizar o login. Tente novamente mais tarde.';
+
+                    echo "<div class= 'alerta alerta-erro'>".htmlspecialchars($texto)."</div>";
+                }
+
     ?>
 
         <form id="form-login" class="formulario" method="post" action="actions/auth_login.php">
