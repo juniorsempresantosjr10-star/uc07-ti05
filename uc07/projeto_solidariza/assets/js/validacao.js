@@ -1,6 +1,6 @@
 // Validação do formulário de cadastro
 
-const form = document.getElementById('form-cadastro');
+const formCadastro = document.getElementById('form-cadastro');
 
 //se o formulário existir, adiciona os eventos de validação
 
